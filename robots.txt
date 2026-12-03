@@ -1,4 +1,4 @@
-# Open to everything, including the crawlers that power AI search and answers, so Switch ON Digital can be found there.
+# Open to everything, including the crawlers that power AI search and answers, so SwitchON Digital can be found there.
 User-agent: *
 Allow: /
 

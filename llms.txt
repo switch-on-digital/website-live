@@ -1,6 +1,6 @@
-# Switch ON Digital
+# SwitchON Digital
 
-> Switch ON Digital builds management software and connected mobile apps that replace spreadsheets and paper, mainly for manufacturers, plus online stores and websites for any business. It is based in Brisbane, Australia, and works with clients across the country. Clients own everything built for them, including the code, designs and content. Visitors describe their project in a short chat, get a typical price range in AUD (inc GST), and the team gets back to them to confirm the details.
+> SwitchON Digital builds management software and connected mobile apps that replace spreadsheets and paper, mainly for manufacturers, plus online stores and websites for any business. It is based in Brisbane, Australia, and works with clients across the country. Clients own everything built for them, including the code, designs and content. Visitors describe their project in a short chat, get a typical price range in AUD (inc GST), and the team gets back to them to confirm the details.
 
 ## Services
 - [Management software](https://switchondigital.au/management-software/): custom management software and connected mobile apps for manufacturers and other businesses, replacing spreadsheets and paper.
@@ -10,5 +10,5 @@
 
 ## Other
 - [Home and project chat](https://switchondigital.au/): describe a project and get a price range.
-- [Careers](https://switchondigital.au/careers/): send an application to work with Switch ON Digital.
+- [Careers](https://switchondigital.au/careers/): send an application to work with SwitchON Digital.
 - [Privacy policy](https://switchondigital.au/privacy/)
